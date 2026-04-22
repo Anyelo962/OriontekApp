@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.oriontekapp.presentation.clientlist.ClientListViewModelTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-04-22T21:42:28.448Z" hostname="Anyelos-MacBook-Pro.local" time="0.092">
+  <properties/>
+  <testcase name="clients are loaded after init" classname="com.example.oriontekapp.presentation.clientlist.ClientListViewModelTest" time="0.067"/>
+  <testcase name="deleteClient calls use case" classname="com.example.oriontekapp.presentation.clientlist.ClientListViewModelTest" time="0.021"/>
+  <testcase name="initial state has loading true" classname="com.example.oriontekapp.presentation.clientlist.ClientListViewModelTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

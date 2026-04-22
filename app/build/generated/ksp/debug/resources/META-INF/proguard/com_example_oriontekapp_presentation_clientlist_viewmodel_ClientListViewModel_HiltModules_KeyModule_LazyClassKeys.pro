@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.example.oriontekapp.presentation.clientlist.viewmodel.ClientListViewModel

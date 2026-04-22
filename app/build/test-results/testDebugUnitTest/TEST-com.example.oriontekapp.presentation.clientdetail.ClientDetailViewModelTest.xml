@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-04-22T21:42:28.221Z" hostname="Anyelos-MacBook-Pro.local" time="0.175">
+  <properties/>
+  <testcase name="openAddAddress sets showBottomSheet true and no initial address" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.103"/>
+  <testcase name="loadClient populates client state" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.005"/>
+  <testcase name="dismissDeleteClient clears showDeleteClientDialog" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.002"/>
+  <testcase name="saveAddress with id 0 calls add" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.023"/>
+  <testcase name="confirmDeleteClient calls deleteClientUseCase and sets clientDeleted" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.012"/>
+  <testcase name="saveAddress with id gt 0 calls update" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.007"/>
+  <testcase name="openEditAddress sets bottomSheetAddress" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.005"/>
+  <testcase name="requestDeleteClient sets showDeleteClientDialog true" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.008"/>
+  <testcase name="confirmDeleteAddress calls delete and clears addressToDelete" classname="com.example.oriontekapp.presentation.clientdetail.ClientDetailViewModelTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.oriontekapp.presentation.clientform.ClientFormViewModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-04-22T21:42:28.398Z" hostname="Anyelos-MacBook-Pro.local" time="0.049">
+  <properties/>
+  <testcase name="save with blank name sets nameError" classname="com.example.oriontekapp.presentation.clientform.ClientFormViewModelTest" time="0.036"/>
+  <testcase name="loadClient in edit mode populates fields" classname="com.example.oriontekapp.presentation.clientform.ClientFormViewModelTest" time="0.006"/>
+  <testcase name="save with invalid email sets emailError" classname="com.example.oriontekapp.presentation.clientform.ClientFormViewModelTest" time="0.001"/>
+  <testcase name="save with valid fields calls saveClientUseCase" classname="com.example.oriontekapp.presentation.clientform.ClientFormViewModelTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

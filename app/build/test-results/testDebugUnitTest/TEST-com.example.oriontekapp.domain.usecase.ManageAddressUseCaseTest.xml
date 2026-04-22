@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.oriontekapp.domain.usecase.ManageAddressUseCaseTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-04-22T21:42:28.157Z" hostname="Anyelos-MacBook-Pro.local" time="0.044">
+  <properties/>
+  <testcase name="delete calls repository deleteAddress" classname="com.example.oriontekapp.domain.usecase.ManageAddressUseCaseTest" time="0.03"/>
+  <testcase name="add calls repository addAddress" classname="com.example.oriontekapp.domain.usecase.ManageAddressUseCaseTest" time="0.007"/>
+  <testcase name="update calls repository updateAddress" classname="com.example.oriontekapp.domain.usecase.ManageAddressUseCaseTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
